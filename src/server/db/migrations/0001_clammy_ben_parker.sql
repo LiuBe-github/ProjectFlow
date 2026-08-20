@@ -1,0 +1,1 @@
+ALTER TABLE `projects` ADD `git_repo_url` text;
